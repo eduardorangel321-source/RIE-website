@@ -1,0 +1,1 @@
+document.querySelectorAll('.cards div').forEach(c=>c.onmouseover=()=>c.style.transform='scale(1.05)');document.querySelectorAll('.cards div').forEach(c=>c.onmouseout=()=>c.style.transform='scale(1)');
